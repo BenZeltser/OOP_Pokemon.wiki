@@ -1,0 +1,12 @@
+class Edge:
+
+    def __init__(self, src, w, dest):
+
+
+    def __str__(self):
+
+    def getSRC(self):
+    
+    def getDest(self):
+    
+    def getWeight(self):
